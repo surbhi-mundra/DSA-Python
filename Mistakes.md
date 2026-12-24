@@ -134,3 +134,75 @@ Final result: 40/40 test cases passed with debugging assistance.
 - Reattempt questions solved with assistance.
 - Complete 45 minutes of Python Fluency daily.
 
+## December 24, 2026 — Mistakes & Learnings
+
+### Selection Sort
+- Confused minimum value with minimum index.
+- Swapping must occur after completing the inner traversal.
+- Update the correct variable when a new minimum is found.
+
+### Second Largest Element
+- Do not replace sentinel values before completing traversal.
+- Handle arrays with no second distinct element.
+- Consider negative numbers when initializing maximum values.
+
+### Check if Array Is Sorted
+- One correctly ordered pair does not prove the entire array is sorted.
+- Return True only after successful traversal.
+- Check the boundary of the pointer accessing the next element.
+
+### Remove Duplicates
+- Removing an element shifts subsequent elements to the left.
+- Avoid incrementing the same pointer twice in one iteration.
+- Use condition inversion to eliminate unnecessary branches.
+- In-place modification differs from reassigning a list.
+- The last unique element's index plus one gives the unique element count.
+
+### Right Rotate by One
+- Right shifting requires copying elements from index i to i + 1.
+- Traverse backwards to prevent overwriting unprocessed values.
+- Guard clauses must execute before potentially invalid operations.
+- A bare return exits a function without returning a meaningful value.
+
+### Right Rotate by K
+- Normalize rotations using k % n.
+- Check for an empty array before modulo or indexing operations.
+- Helper functions can modify the original mutable list.
+- Three reversals achieve rotation in O(n) time and O(1) auxiliary space.
+
+### Move Zeroes
+- Understand the independent responsibilities of each pointer.
+- Two independent if statements can both execute in the same iteration.
+- Preserve the relative order of non-zero elements.
+- Passing sample tests does not guarantee full submission acceptance.
+
+### Linear Search
+- Return the index immediately when the target is found.
+- Return -1 only after unsuccessful traversal.
+
+### Merge Sorted Arrays Without Duplicates
+- Short-circuit evaluation follows left-to-right execution.
+- Check whether the result list is empty before accessing result[-1].
+- Increment pointers even when duplicate elements are skipped.
+- Compare each pointer against the length of its own array.
+
+### Recurring Weaknesses
+- Execution order and indentation.
+- Pointer initialization and progression.
+- Edge-case placement.
+- Function calls and arguments.
+- Premature returns.
+- Index versus value confusion.
+
+### Progress
+- Selection Sort revision: 50/50.
+- Second Largest Element: 40/40.
+- Check Sorted Array: 40/40.
+- Remove Duplicates: 40/40.
+- Right Rotate by One: 40/40.
+- Right Rotate by K: 50/50.
+- Move Zeroes: 40/40.
+- Linear Search: 40/40.
+- Union of Sorted Arrays: 40/40.
+
+Lectures completed through Part 32.

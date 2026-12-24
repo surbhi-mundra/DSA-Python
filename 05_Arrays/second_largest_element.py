@@ -1,7 +1,4 @@
 class Solution:
-        
-
-
     def secondLargest(self, nums: list[int]) -> int:
         k = float('-inf')
         k_before = float('-inf')
@@ -11,7 +8,6 @@ class Solution:
         
         while i < len(nums):
             if nums[i] > k:
-                
                 k_before = k
                 k = nums[i]
 
@@ -22,7 +18,6 @@ class Solution:
 
         if k_before == float ('-inf'):
             k_before = -1
-
 
         return k_before
 
