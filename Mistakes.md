@@ -70,3 +70,67 @@ Final result: 40/40 test cases passed with debugging assistance.
 - Python data types and their supported methods.
 - Function calls and return values.
 - Translating correct logical reasoning into Python implementation.
+## December 23–24, 2026 — Revision and Learnings
+
+### Quick Sort — 50/50 passed
+- Understand the separate responsibilities of sortArray(), quickSort(), and partition().
+- Distinguish between the public method and internal helper methods.
+- Understand self, parameters, arguments, type hints and return values.
+- Understand how recursive calls modify the same mutable list.
+- Verify recursive boundaries and base cases.
+- In-place partitioning uses O(1) extra space, excluding recursion.
+- Recursion stack: O(log n) average, O(n) worst case.
+
+### Find Prime Numbers in Array — 60/60 passed
+- Do not return True before checking all possible divisors.
+- A return statement immediately terminates the function.
+- Understand where to place increments and return statements.
+- Handle cases where the loop never executes, such as 2 and 3.
+- Correctly pass array elements rather than indices to helper methods.
+- Nested function calls can multiply time complexity.
+- Revise square-root optimization for prime checking.
+
+### LC 2176 — Count Equal and Divisible Pairs — 50/50 passed
+- Reset the inner pointer for every new outer iteration.
+- Understand the independent responsibilities of nested loops.
+- Place increments at the correct indentation level.
+- Distinguish between comparing elements and comparing indices.
+- Time complexity: O(n^2).
+- Auxiliary space complexity: O(1).
+
+### Largest Element — 40/40 passed
+- Avoid initializing the maximum to zero when negatives are allowed.
+- Increment the traversal pointer exactly once per iteration.
+- Do not skip elements accidentally.
+- Avoid repeatedly calculating an unchanged maximum inside a loop.
+
+### Second Largest Distinct Element — 40/40 passed
+- Distinctness is independent of whether numbers are positive or negative.
+- Update the previous largest before updating the largest.
+- A new second largest must be smaller than the largest but greater than the current second largest.
+- Avoid unnecessary special cases for arrays of length two.
+- Duplicate elements do not necessarily mean no second largest exists.
+- Negative infinity represents an answer not yet found.
+- Minus one is the required output when no second largest exists.
+- Never replace negative infinity with minus one prematurely.
+- Perform final validation after the entire traversal.
+- Counter, sets and sorting are unnecessary for this approach.
+- Incorrect indentation can break an otherwise correct algorithm.
+
+### Recurring Weaknesses
+- Indentation and execution order.
+- Placement of return statements.
+- Pointer initialization, resetting and increments.
+- Function arguments and helper method calls.
+- Mutable references and in-place implementation.
+- Premature edge-case handling.
+- Translating correct intuition into executable Python.
+
+### Learning Rules
+- Dry run before implementation.
+- Dry run failed test cases before changing code.
+- Understand why a condition is needed before adding it.
+- Avoid introducing unnecessary libraries or data structures.
+- Reattempt questions solved with assistance.
+- Complete 45 minutes of Python Fluency daily.
+
