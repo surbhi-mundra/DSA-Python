@@ -206,3 +206,71 @@ Final result: 40/40 test cases passed with debugging assistance.
 - Union of Sorted Arrays: 40/40.
 
 Lectures completed through Part 32.
+
+## December 25, 2026 — Arrays, Hashing and Kadane's Algorithm
+
+### Lecture 33 — Missing Number (LC268)
+- Mathematical summation avoids unnecessary auxiliary data structures.
+- Expected sum: `n * (n + 1) // 2`.
+- Missing number = expected sum − actual sum.
+- XOR is another optimal approach.
+- Complexity: O(n) time, O(1) auxiliary space.
+- Local tests: 40/40 passed.
+
+### Lecture 34 — Maximum Consecutive Ones (LC485)
+- Reset the consecutive count whenever a zero is encountered, regardless of whether a new maximum has been found.
+- Incorrect indentation can make resetting conditional on updating the maximum.
+- Always account for the final consecutive sequence after traversal.
+- Complexity: O(n) time, O(1) auxiliary space.
+- Local tests: 40/40.
+- LeetCode: 45/45 accepted.
+
+### Lecture 35 — Two Sum (LC1)
+- Check whether the complement exists before inserting the current element into the dictionary.
+- Inserting before checking can cause an element to match itself.
+- An index map stores element → index, whereas a frequency map stores element → count.
+- Dictionary lookup and insertion take O(1) average time.
+- Auxiliary space includes temporary dictionaries.
+- Complexity: O(n) average time, O(n) auxiliary space.
+- Local tests: 40/40.
+- LeetCode: 66/66 accepted.
+
+### Lecture 36 — Maximum Subarray Sum (LC53)
+- Kadane's algorithm discards a negative cumulative sum, not individual negative elements.
+- Update the maximum before resetting the running sum.
+- Initialize the maximum to negative infinity to handle all-negative arrays.
+- Remember to increment the pointer in a while loop.
+- Python for loops automatically advance to the next element.
+- Complexity: O(n) time, O(1) auxiliary space.
+- Local tests: 40/40.
+- LeetCode: 210/210 accepted.
+
+### LC918 — Maximum Sum Circular Subarray (Incomplete)
+- Circular indexing can be represented using modulo.
+- A valid circular subarray cannot contain the same original index twice.
+- O(n) complexity permits multiple constant-number linear traversals.
+- Distinguish between individual negative elements and a contiguous minimum-sum subarray.
+- Ordinary Kadane and reverse Kadane track different running sums.
+- Do not confuse the entire array sum with the maximum subarray sum.
+- Circular candidate = entire array sum − minimum contiguous subarray sum.
+- Consider both circular and non-circular candidates.
+- The all-negative case requires special handling because an empty subarray is invalid.
+- Avoid arithmetic mistakes during manual dry runs.
+- Current result: 27/40 test groups.
+- Reattempt independently on December 26.
+
+### Recurring weaknesses
+- Conditional placement and indentation.
+- Running sums versus recorded maximum/minimum values.
+- Translating mathematical intuition into Python.
+- Handling edge cases before returning.
+- Manual dry-run accuracy.
+
+### Daily progress
+- Lecture implementations completed: 33–36.
+- Local tests passed on completed problems: 160.
+- Confirmed LeetCode tests passed: 321.
+- Total confirmed tests: 481.
+- Lecture milestone: 36/50.
+- LC918 remains incomplete.
+- LC268 full LeetCode submission remains unconfirmed.
