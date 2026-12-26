@@ -274,3 +274,40 @@ Lectures completed through Part 32.
 - Lecture milestone: 36/50.
 - LC918 remains incomplete.
 - LC268 full LeetCode submission remains unconfirmed.
+
+## December 26, 2026 — Lectures 38–39
+
+### LC121 — Best Time to Buy and Sell Stock (Previous late-night session)
+- Track the global minimum purchase price rather than just adjacent price decreases.
+- Preserve the maximum profit instead of overwriting it.
+- Maintain consistent variable names (`min_price` vs `min_profit`).
+- Avoid redundant comparisons.
+- Time: O(n), auxiliary space: O(1).
+
+### LC2149 — Rearrange Array Elements by Sign
+- Direct swapping can destroy the relative ordering of elements.
+- Separate positive and negative placement pointers preserve ordering.
+- Increment each placement pointer by two.
+- Time: O(n), auxiliary space: O(1), excluding output.
+
+#### Python implementation efficiency
+- While loop: 67 ms.
+- For loop with indices: 54 ms.
+- Direct element traversal: 40 ms.
+- Direct element traversal with else: 37 ms.
+- Observed runtime reduction: 44.78%.
+- All implementations had the same asymptotic complexity.
+- Individual LeetCode runtimes fluctuate and are not controlled benchmarks.
+- Revise extended slice assignment during Python fluency.
+
+### LC128 — Longest Consecutive Sequence
+- Distinguish the next array index from the next consecutive integer.
+- Identify sequence starts by checking whether the predecessor exists.
+- Initialize the sequence length to 1, not 0.
+- Reset the count for every new sequence.
+- Maintain a separate maximum sequence length.
+- Iterate over the set instead of the original array to avoid repeatedly exploring sequences with duplicate starting elements.
+- Nested loops do not necessarily imply quadratic complexity.
+- Time: O(n) average, auxiliary space: O(n).
+- Local tests: 40/40.
+-
