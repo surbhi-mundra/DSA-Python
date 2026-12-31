@@ -310,4 +310,103 @@ Lectures completed through Part 32.
 - Nested loops do not necessarily imply quadratic complexity.
 - Time: O(n) average, auxiliary space: O(n).
 - Local tests: 40/40.
--
+
+## December 27, 2026 — Matrices and Greedy
+
+### Matrix Traversal and Row-wise Sum
+
+- Check for an empty matrix before accessing matrix[0].
+- Distinguish between the number of rows and columns.
+- Understand how nested loop order determines traversal direction.
+- Distinguish a complete row from an individual matrix element.
+- Reset the running sum for each new row.
+- Append the completed sum only after the inner loop finishes.
+
+### Set Matrix Zeroes — LC 73 (Brute Force)
+
+- Do not overwrite row and column coordinates with matrix dimensions.
+- Distinguish coordinate variables from dimension variables.
+- Use matrix dimensions as traversal boundaries.
+- Do not confuse assignment (=) with comparison (==).
+- Check variable names for spelling inconsistencies.
+- Distinguish original zeros from newly marked elements.
+
+Result: 40/40 passed with debugging assistance.
+Better and optimal implementations pending.
+
+### LC 605 — Can Place Flowers
+
+- Consider boundary positions when checking adjacent elements.
+- Account for newly planted flowers during subsequent iterations.
+- Understand how in-place modification affects later decisions.
+
+Result: 130/130 accepted with guidance.
+Independent revision pending.
+
+
+## December 28–29, 2026
+
+### Set Matrix Zeroes — LC 73 (December 28)
+
+- Confusion between original zeros and newly created marker zeros.
+- Confusion between row and column marker responsibilities.
+- Difficulty understanding why matrix[0][0] cannot independently
+  represent both the first row and the first column.
+- Need to understand traversal order before modifying a matrix.
+
+Status: Optimal approach discussed; implementation pending.
+
+### 3Sum — LC 15 (December 29)
+
+1. Failed to reset the hashing set for each new outer iteration.
+2. Returned a generator expression instead of a list.
+3. Used left <= right, allowing the same index to be reused.
+4. Used left != right, allowing pointers to cross.
+5. Failed to reset the right pointer for each new outer iteration.
+6. Failed to move pointers after finding a valid triplet,
+   causing an infinite loop.
+7. Moved both pointers unnecessarily when the sum was not zero.
+8. Confused comparisons between indices and element values.
+9. Mixed duplicate skipping with sum-based pointer movement.
+10. Moved pointers before recording a valid triplet.
+11. Used a single if instead of while to skip repeated values.
+12. Used continue without incrementing the outer pointer.
+13. Accessed adjacent elements without checking boundaries.
+14. Used list membership for deduplication, adding search overhead.
+
+Status: Accepted 316/316. Assisted implementation.
+Revision priority: HIGH.
+
+### 4Sum — LC 18 (December 29)
+
+1. Failed to reinitialize j for each new value of i.
+2. Incorrectly suspected the valid j duplicate-skipping condition.
+3. Confused pointer convergence with algorithm failure.
+4. Used right += 1 instead of right -= 1 when sum > target,
+   causing an IndexError on LeetCode.
+
+Status: Accepted 295/295.
+Algorithm independently developed; debugging guidance received.
+
+### Recurring weaknesses
+
+- Variable initialization and reset responsibilities.
+- Pointer movement and direction.
+- Loop invariants and termination.
+- Boundary checks before indexing.
+- Index versus element comparisons.
+- Order of execution.
+- Duplicate handling.
+- Translating correct intuition into correct implementation.
+
+### Mandatory pre-submission checklist
+
+- What does each variable represent?
+- When is each variable initialized?
+- When must each variable be reset?
+- Does every loop iteration make progress?
+- Can any pointers cross or reuse an index?
+- Are boundaries checked before accessing elements?
+- Am I recording the answer before modifying its variables?
+- Have I manually dry-run an ordinary case and an edge case?
+- Is my LeetCode code identical to my tested local code?
